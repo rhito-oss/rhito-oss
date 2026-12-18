@@ -1,3 +1,15 @@
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,python,git,github,docker&theme=dark" alt="Skills" />
-</p>
+# Skills: 
+
+## Essentials 
+- GitHub
+- Git
+- Docker
+- Rust
+- Python
+
+## Complementary 
+
+- YAML
+- JSON
+- TOML
+- MarkDown
